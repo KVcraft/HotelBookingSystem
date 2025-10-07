@@ -1,0 +1,6 @@
+1. Run the MySQL queries located in the Database folder to setup the database.
+2. Run Hotel Booking System.jar
+3. Enter login details
+	Username: kvcraft
+	Password: kvcraft4real
+	
